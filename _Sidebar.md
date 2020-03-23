@@ -1,6 +1,10 @@
 <details open="">
 <summary>Install</summary>
-<p>[MapEditor](/MapEditor)r</p>
+<p>
+
+[MapEditor](/MapEditor)
+
+</p>
 </details>
 <details open="">
 <summary>Configure</summary>
