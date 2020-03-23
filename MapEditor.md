@@ -1,10 +1,17 @@
+
 * Install
-You need python.
-PyQt5 is required.
-Download this file [MapEditor.zip](https://github.com/TextWar/Textwar-MapEditor/archive/master.zip) and unzip it.
-run
-`$ python mapeditor.py` in linux
-# or 
-`> py mapeditor.py` in windows
+> Python and PyQt5 is required.
+> Download this file and unzip it. [MapEditor.zip](https://github.com/TextWar/Textwar-MapEditor/archive/master.zip)
+
+> run
+
+`python mapeditor.py` in linux
+
+or
+
+`py mapeditor.py` in windows
+***
 * Usage
+
+
 ![usage.png](https://i.loli.net/2020/03/23/VO5JWAXx9Myndgb.png) 
