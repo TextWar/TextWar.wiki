@@ -2,7 +2,7 @@
 <summary>Install</summary>
 <p>
 
-[MapEditor](/MapEditor)
+[MapEditor](/TextWar/QQTextWar/wiki/MapEditor)
 
 </p>
 </details>
