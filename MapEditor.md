@@ -19,4 +19,4 @@ have not finished yet.
 
 Chinese ver.
 
-![usage.png](https://i.loli.net/2020/03/23/VO5JWAXx9Myndgb.png) 
+<img src="https://i.loli.net/2020/03/23/VO5JWAXx9Myndgb.png">
