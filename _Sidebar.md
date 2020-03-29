@@ -20,6 +20,8 @@
 <details open="">
 <summary>Protocol</summary>
 <p>
+
 [TextWarProtocol](/TextWar/QQTextWar/wiki/TextWarProtocol)
+
 </p>
 </details>
