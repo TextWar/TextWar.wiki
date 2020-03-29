@@ -19,6 +19,6 @@
 <p></p>
 <summary>Protocol</summary>
 <p>
-<summary>TextWarProtocol</summary>
+[MapEditor](/TextWar/QQTextWar/wiki/TextWarProtocol)
 </p>
 </details>
