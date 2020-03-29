@@ -17,4 +17,8 @@
 <details open="">
 <summary>Plugins</summary>
 <p></p>
+<summary>Protocol</summary>
+<p>
+<summary>TextWarProtocol</summary>
+</p>
 </details>
