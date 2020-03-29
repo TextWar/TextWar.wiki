@@ -17,8 +17,9 @@
 <details open="">
 <summary>Plugins</summary>
 <p></p>
+</details>
 <details open="">
-<summary>Protocol</summary>
+<summary>Client</summary>
 <p>
 
 [TextWarProtocol](/TextWar/QQTextWar/wiki/TextWarProtocol)
