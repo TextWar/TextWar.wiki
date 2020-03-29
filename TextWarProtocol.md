@@ -4,6 +4,9 @@ TextWar client and server interact through the TextWar protocol, which is an app
 
 This is the structure.
 [TextWar]\r\n
+
 Time-Stamp:  xxx\r\n
+
 Data-Length: xxx\r\n\r\n
+
 {data json base64}
