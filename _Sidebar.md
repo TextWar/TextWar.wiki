@@ -17,13 +17,11 @@
 <details open="">
 <summary>Plugins</summary>
 <p>
-***
-
+<input>
 <details open="">
-<summary>Event</summary>
+*  <summary>Event</summary>
 <p></p>
 </details>
-
 </p>
 </details>
 <details open="">
