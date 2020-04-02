@@ -10,7 +10,7 @@ And autonomously implement client and server extensions.
 
 TextWar is composed of TextWar core, TextWar plugin, TextWar protocol, TextWar console, TextWar client connector, TextWar map generator and its derived client.
 
-TextWar provides a map editor, which you can find and download through the Map-Editor entry.
+TextWar provides a map editor, which you can find and download through the [Map-Editor](https://github.com/TextWar/TextWar/wiki/MapEditor) entry.
 
 #### Thanks
 
