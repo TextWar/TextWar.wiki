@@ -36,4 +36,12 @@ The communication part and protocol part of this code do not provide encryption 
 
 #### Thanks
 
-At the same time, thanks to the founders of the game, MagicLu,JunheFafa,XMing, Gunveda,MoYang, (there is no order)
+At the same time, thanks to the founders of the game,
+
+- MagicLu
+- JunheFafa
+- XMing
+- Gunveda
+- MoYang
+
+(there is no order)
