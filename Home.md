@@ -18,4 +18,4 @@ TextWar provides a map editor, which you can find and download through the [Map-
 
 #### Thanks
 
-At the same time, thanks to the creators of the game, MagicLu,JunheFafa,XMing, Gunveda, (there is no order)
+At the same time, thanks to the creators of the game, MagicLu,JunheFafa,XMing, Gunveda,MoYang, (there is no order)
