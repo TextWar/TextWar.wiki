@@ -14,7 +14,7 @@ TextWar provides a map editor, which you can find and download through the [Map-
 
 #### The Frame
 
-![image](https://github.com/TextWar/TextWar/readme_image/TextWar_Frame.png)
+![image](https://github.com/TextWar/TextWar/blob/master/readme_image/TextWar_Frame.png)
 
 #### Thanks
 
