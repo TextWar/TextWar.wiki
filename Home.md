@@ -16,6 +16,24 @@ TextWar provides a map editor, which you can find and download through the [Map-
 
 ![image](https://github.com/TextWar/TextWar/blob/master/readme_image/TextWar_Frame.png)
 
+
+#### LICENSE
+
+```
+                        TEXT WAR PUBLIC LICENSE V 1.0
+                      @CopyRight TextWar Game Dev Studio
+NOTICE: This is a license licensed by the TextWar team, and you must follow any entries or use rights when using the code.
+            1. Allow closed source, modify, and sell auxiliary products of the game, such as equipment, gold coins, etc.
+            2. The code must not be sold, but it can be used to earn player profits.
+            3. Must indicate team information for source code and links to open source code.
+            4. Author names and team names must not be modified.
+```
+
+#### NOTICE
+
+The communication part and protocol part of this code do not provide encryption algorithms. If you want to encrypt, please modify it yourself or send an issue
+
+
 #### Thanks
 
 At the same time, thanks to the founders of the game, MagicLu,JunheFafa,XMing, Gunveda,MoYang, (there is no order)
