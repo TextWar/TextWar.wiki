@@ -12,6 +12,10 @@ TextWar is composed of TextWar core, TextWar plugin, TextWar protocol, TextWar c
 
 TextWar provides a map editor, which you can find and download through the [Map-Editor](https://github.com/TextWar/TextWar/wiki/MapEditor) entry.
 
+#### The Frame
+
+![image](https://github.com/TextWar/TextWar/readme_image/TextWar_Frame.png)
+
 #### Thanks
 
 At the same time, thanks to the creators of the game, MagicLu,JunheFafa,XMing, Gunveda, (there is no order)
