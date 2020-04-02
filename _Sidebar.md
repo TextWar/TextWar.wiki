@@ -1,34 +1,35 @@
-<details open="">
+<details>
 <summary>Install</summary>
 <p>
 
 [MapEditor](/TextWar/QQTextWar/wiki/MapEditor)
-
+<h1></h1>
 </p>
 </details>
-<details open="">
+<details>
 <summary>Configure</summary>
-<p></p>
+<p><h1></h1></p>
 </details>
-<details open="">
+<details>
 <summary>Api</summary>
-<p></p>
+<p><h1></h1></p>
 </details>
-<details open="">
+<details>
 <summary>Plugins</summary>
 <p>
-<input>
-<details open="">
-*  <summary>Event</summary>
+<details>
+<summary>Event</summary>
 <p></p>
 </details>
+<h1></h1>
 </p>
 </details>
-<details open="">
+<details>
 <summary>Client</summary>
 <p>
 
 [TextWarProtocol](/TextWar/QQTextWar/wiki/TextWarProtocol)
 
-</p>
+</p> 
+<h1></h1>
 </details>
