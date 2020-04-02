@@ -33,6 +33,10 @@ NOTICE: This is a license licensed by the TextWar team, and you must follow any 
 
 The communication part and protocol part of this code do not provide encryption algorithms. If you want to encrypt, please modify it yourself or send an issue
 
+#### Menu
+
+- Plugin
+- Client
 
 #### Thanks
 
