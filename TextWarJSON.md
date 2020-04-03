@@ -78,7 +78,7 @@ Note：Return here is the content of data after a normal return
 ### Player
 
 1. Player Register
-```
+```json
 {
     "type" : "player",
     "action" : "register",
