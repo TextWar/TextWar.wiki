@@ -60,6 +60,8 @@
 [TextWarProtocol](/TextWar/TextWar/wiki/TextWarProtocol)
 
 [TextWarJSON](/TextWar/TextWar/wiki/TextWarJSON)
+
+[TextWarId](https://github.com/TextWar/TextWar/wiki/TextWarId)
 </dd>
 <h1></h1>
 </p>
