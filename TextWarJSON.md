@@ -83,10 +83,36 @@ Note：Return here is the content of data after a normal return
     "type" : "player",
     "action" : "register",
     "name" : "$username",
-    "password" : "$password"
+    "password" : "$password",
+    "rad"    : 5 //Player-centered field of vision after the delegate returns to the map
+}
+``` 
+return: the map json
+
+2. Player Login
+
+```json
+{
+    "type" : "player",
+    "action" : "login",
+    "name" : "$username",
+    "password" : "$password",
+    "rad"    : 5
 }
 ```
 return: the map json
 
-2. Player Login
+### Map
+
+1. 
+
+```json
+{
+      "type" : "map",
+      "action" : "update",
+      "player" : 12331222, 
+      “rad"    : 5
+}
+```
+
 
