@@ -78,13 +78,14 @@ Note：Return here is the content of data after a normal return
 ### Player
 
 1. Player Register
+```
 {
     "type" : "player",
     "action" : "register",
     "name" : "$username",
     "password" : "$password"
 }
-
+```
 return: the map json
 
 2. Player Login
