@@ -111,7 +111,7 @@ return: the map json
       "type" : "map",
       "action" : "update",
       "player" : 12331222, 
-      “rad"    : 5
+      "rad"    : 5
 }
 ```
 
