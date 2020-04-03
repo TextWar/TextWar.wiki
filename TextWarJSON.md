@@ -39,8 +39,8 @@ SendJSON is mainly a request sent by the client to the server, and the server wi
 
 ```json
 {
-   type: "handler_type",
-   // ...
+   "type" : "handler_type",
+   //...
 }
 
 ```
@@ -60,9 +60,9 @@ data represents additional json objects, such as map json, etc.
 
 ```json
 {
-    state : code,
-    message: "xxx",
-    data : {json}
+    "state" : code,
+    "message" : "xxx",
+    "data" : {json}
 }
 ```
 
