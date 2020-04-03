@@ -70,7 +70,6 @@ data represents additional json objects, such as map json, etc.
 
 - Player
 - Map
-- DataPacket
 - Mob
 
 Note：Return here is the content of data after a normal return
