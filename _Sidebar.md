@@ -59,7 +59,7 @@
 
 [TextWarProtocol](/TextWar/TextWar/wiki/TextWarProtocol)
 
-[TextWarJSON(/TextWar/TextWar/wiki/TextWarJSON)
+[TextWarJSON](/TextWar/TextWar/wiki/TextWarJSON)
 </dd>
 <h1></h1>
 </p>
