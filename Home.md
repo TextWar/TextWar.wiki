@@ -42,10 +42,10 @@ The communication part and protocol part of this code do not provide encryption 
 
 At the same time, thanks to the founders of the game,
 
-- MagicLu
-- JunheFafa
-- XMing
-- Gunveda
-- MoYang
+- [MagicLu](https://github.com/MagicLu550?tab=followers)
+- [FafaJunhe](https://github.com/fafa-junhe)
+- [XMing](https://github.com/YxMingY)
+- [Gunveda](https://github.com/GunVeda)
+- [MoYang](https://github.com/Timolop233)
 
 (there is no order)
