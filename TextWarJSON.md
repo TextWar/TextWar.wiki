@@ -104,7 +104,9 @@ return: the map json
 
 ### Map
 
-1. 
+1. Map Update
+
+Used to update the map information where the player is currently
 
 ```json
 {
