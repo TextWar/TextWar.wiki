@@ -57,8 +57,9 @@
 <summary>Protocol</summary>
 <p><dd><br>
 
-[TextWarProtocol](/TextWar/QQTextWar/wiki/TextWarProtocol)
+[TextWarProtocol](/TextWar/TextWar/wiki/TextWarProtocol)
 
+[TextWarJSON(/TextWar/TextWar/wiki/TextWarJSON)
 </dd>
 <h1></h1>
 </p>
