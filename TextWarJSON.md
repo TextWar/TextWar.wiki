@@ -5,7 +5,8 @@ TextWarJSON is based on the json data standard transmitted by TextWarProtocol. W
 When the client receive the state `100`,The client must disconnect the server and reconnect the server after 1
 second.
 
-When you reconnect , you should send the player's username and password to the server again.
+When you reconnect , you should send the player's username and password to the server again.Then you will  get a
+new map json for client
 
 ```json
 {
