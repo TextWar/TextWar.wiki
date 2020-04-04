@@ -14,4 +14,13 @@ The `EventPriority` enumeration class provides priority definitions, they will b
 
 EventManager is used to indicate a method that will be called by the event, which is marked with type, priority, type represents before and after the call, if type is `0`, it is called before the action is completed, type `1` is called after the action
 
+## Events
 
+- PlayerEvent
+   - PlayerJoinEvent
+   - PlayerExitEvent
+- MapEvent
+   - MapLoadEvent
+- ProtocolEvent
+   - PacketReceiveEvent
+   - PacketSendEvent
