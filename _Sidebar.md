@@ -37,8 +37,7 @@
 <summary>Event</summary>
 <p><dd><br>
 
-[Event](/TextWar/TextWar/wiki/Event)
-
+[comment]: <> (Things here)
 </dd>
 <h1></h1>
 </p>
@@ -77,6 +76,7 @@
 <details>
 <summary>Events</summary>
 <p><dd><br>
+[Event](/TextWar/TextWar/wiki/Event)
 
 </dd>
 <h1></h1>
