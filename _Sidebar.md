@@ -76,6 +76,7 @@
 <details>
 <summary>Events</summary>
 <p><dd><br>
+
 [Event](/TextWar/TextWar/wiki/Event)
 
 </dd>
