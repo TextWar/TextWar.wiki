@@ -136,7 +136,7 @@ Used to update the map information where the player is currently
 
 ## TextWar Response
 
-1. send message
+1. send message to a player
 ```json
 {
    "state" : 200,
@@ -148,4 +148,26 @@ Used to update the map information where the player is currently
    }
 }
 ```
-
+2. player chats
+```json
+{
+   "state" : 200,
+   "message" : "id: #{qq} send a message",
+   "data":{
+      "id":"#{qq}",
+      "action":"chat",
+      "message":"the message which player send"
+   }
+}
+```
+3. server broadcast
+```json
+{
+   "state" : 200,
+   "message" : "broadcast",
+   "data":{
+      "action":"broadcast",
+      "message":"the message which player send"
+   }
+}
+```
