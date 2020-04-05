@@ -26,3 +26,4 @@ EventManager is used to indicate a method that will be called by the event, whic
    - PacketSendEvent
 - Command
    - CommandExecuteEvent
+   - FoundCommandEvent
