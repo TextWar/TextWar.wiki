@@ -134,4 +134,18 @@ Used to update the map information where the player is currently
 
 ### Mob
 
+## TextWar Response
+
+1. send message
+```json
+{
+   "state" : 200,
+   "message" : "id: #{qq} send a message",
+   "data":{
+      "id":"#{qq}",
+      "action":"sendToPlayer",
+      "message":"the message which player send"
+   }
+}
+```
 
