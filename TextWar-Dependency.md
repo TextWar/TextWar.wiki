@@ -4,19 +4,6 @@
 
 - [Tests](tests)
 
-#### Project Structure
-
-- [PHPTextWarClient](https://github.com/TextWar/TextWar-PHP-Client)
-- [PythonTextWarMapEditor](https://github.com/TextWar/Textwar-MapEditor)
-- [PythonTextWarMapGenerator](https://github.com/TextWar/textwar-py)
-- [TextWarPom](textwar_pom)
-- [TextWarCore](textwar)
-- [TextWarClientConnector](textwar_client_connector)
-- [TextWarConsole](textwar_console)
-- [TextWarPlugin](textwar_plugin)
-- [TextWarProtocol](textwar_protocol)
-- [TextWarQQConnector](textwar_qq_connector) This version has stopped the next maintenance
-
 #### Project Dependency
 
 - com.alibaba:fastjson:1.2.47
