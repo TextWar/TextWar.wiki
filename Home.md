@@ -41,11 +41,11 @@ At the same time, thanks to the founders of the game,
 - [FafaJunhe](https://github.com/fafa-junhe)
 - [XMing](https://github.com/YxMingY)
 - [Gunveda](https://github.com/GunVeda)
-- [MoYang](https://github.com/Timolop233)
 
 The Web Coder
 
 - [Lym](https://github.com/lym12321)
+- [MoYang](https://github.com/Timolop233)
 
 The Drawer
 
