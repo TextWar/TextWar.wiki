@@ -38,13 +38,13 @@ The communication part and protocol part of this code do not provide encryption 
 - [PythonPlugin](https://github.com/TextWar/TextWar-PythonPlugin)
 - [PythonTextWarMapEditor](https://github.com/TextWar/Textwar-MapEditor)
 - [PythonTextWarMapGenerator](https://github.com/TextWar/textwar-py)
-- [TextWarPom](https://github.com/TextWar/TextWar/textwar_pom)
-- [TextWarCore](https://github.com/TextWar/TextWar/textwar)
-- [TextWarClientConnector](https://github.com/TextWar/TextWar/textwar_client_connector)
-- [TextWarConsole](https://github.com/TextWar/TextWar/textwar_console)
-- [TextWarPlugin](https://github.com/TextWar/TextWar/textwar_plugin)
-- [TextWarProtocol](https://github.com/TextWar/TextWar/textwar_protocol)
-- [TextWarQQConnector](https://github.com/TextWar/TextWar/textwar_qq_connector)
+- [TextWarPom](https://github.com/TextWar/TextWar/tree/master/textwar_pom)
+- [TextWarCore](https://github.com/TextWar/TextWar/tree/master/textwar)
+- [TextWarClientConnector](https://github.com/TextWar/TextWar/tree/master/textwar_client_connector)
+- [TextWarConsole](https://github.com/TextWar/TextWar/tree/master/textwar_console)
+- [TextWarPlugin](https://github.com/TextWar/TextWar/tree/master/textwar_plugin)
+- [TextWarProtocol](https://github.com/TextWar/TextWar/tree/master/textwar_protocol)
+- [TextWarQQConnector](https://github.com/TextWar/TextWar/tree/master/textwar_qq_connector)
 
 
 #### Thanks
