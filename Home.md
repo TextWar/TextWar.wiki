@@ -32,6 +32,20 @@ NOTICE: This is a license licensed by the TextWar team, and you must follow any 
 #### NOTICE
 
 The communication part and protocol part of this code do not provide encryption algorithms. If you want to encrypt, please modify it yourself or send an issue
+#### Project Structure
+
+- [PHPTextWarClient](https://github.com/TextWar/TextWar-PHP-Client)
+- [PythonPlugin](https://github.com/TextWar/TextWar-PythonPlugin)
+- [PythonTextWarMapEditor](https://github.com/TextWar/Textwar-MapEditor)
+- [PythonTextWarMapGenerator](https://github.com/TextWar/textwar-py)
+- [TextWarPom](textwar_pom)
+- [TextWarCore](textwar)
+- [TextWarClientConnector](textwar_client_connector)
+- [TextWarConsole](textwar_console)
+- [TextWarPlugin](textwar_plugin)
+- [TextWarProtocol](textwar_protocol)
+- [TextWarQQConnector](textwar_qq_connector)
+
 
 #### Thanks
 
