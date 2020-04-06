@@ -38,13 +38,13 @@ The communication part and protocol part of this code do not provide encryption 
 - [PythonPlugin](https://github.com/TextWar/TextWar-PythonPlugin)
 - [PythonTextWarMapEditor](https://github.com/TextWar/Textwar-MapEditor)
 - [PythonTextWarMapGenerator](https://github.com/TextWar/textwar-py)
-- [TextWarPom](textwar_pom)
-- [TextWarCore](textwar)
-- [TextWarClientConnector](textwar_client_connector)
-- [TextWarConsole](textwar_console)
-- [TextWarPlugin](textwar_plugin)
-- [TextWarProtocol](textwar_protocol)
-- [TextWarQQConnector](textwar_qq_connector)
+- [TextWarPom](https://github.com/TextWar/TextWar/textwar_pom)
+- [TextWarCore](https://github.com/TextWar/TextWar/textwar)
+- [TextWarClientConnector](https://github.com/TextWar/TextWar/textwar_client_connector)
+- [TextWarConsole](https://github.com/TextWar/TextWar/textwar_console)
+- [TextWarPlugin](https://github.com/TextWar/TextWar/textwar_plugin)
+- [TextWarProtocol](https://github.com/TextWar/TextWar/textwar_protocol)
+- [TextWarQQConnector](https://github.com/TextWar/TextWar/textwar_qq_connector)
 
 
 #### Thanks
