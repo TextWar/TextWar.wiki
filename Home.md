@@ -61,7 +61,7 @@ The Web Coder
 - [Lym](https://github.com/lym12321)
 - [MoYang](https://github.com/Timolop233)
 
-The Drawer
+The Painter
 
 - LaoWang
 
