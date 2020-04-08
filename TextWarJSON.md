@@ -1,7 +1,5 @@
 TextWarJSON is based on the json data standard transmitted by TextWarProtocol. When the client and server interact, we use these json to modify and query player data.
 
-NOTICE: One Socket is one client for TextWar Protocol
-
 #### The Reload JSON
 
 When the client receive the state `100`,The client must disconnect the server and reconnect the server after 1
