@@ -2,6 +2,8 @@
 
 TextWar client and server interact through the TextWar protocol, which is an application protocol similar to the HTTP protocol.
 
+NOTICE: One Socket is one client for TextWar Protocol
+
 This is the structure.
 
 ```
