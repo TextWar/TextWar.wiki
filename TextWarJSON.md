@@ -8,6 +8,8 @@ second.
 When you reconnect , you should send the player's username and password to the server again.Then you will  get a
 new map json for client
 
+And the duplicate client will be sent.
+
 ```json
 {
     "state" : 100,
