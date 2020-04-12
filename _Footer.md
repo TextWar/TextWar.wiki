@@ -1,3 +1,3 @@
-@CopyRight TextWar Developing Group -- Studio
+@Copyright TextWar Developing Group -- Studio
 
 Following the Text War Public Licence
