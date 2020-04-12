@@ -47,7 +47,7 @@ description `reload the server`
 
 permission `admin`
 
-5. SetAdmin
+5. SetAdminCommand
 
 name `/admin name true/false`
 
