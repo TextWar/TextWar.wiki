@@ -4,14 +4,12 @@ TextWar's command system is divided into Command and Action. Action is the playe
 
 ### Command Permission
 
-Have Not Finished Yet.
-
 The authority of the command is specified here
 
-- all Everyone can use
-- admin Normal players cannot use
-- player Administrators can not use, ordinary players can use
-- console Only the console can be used
+- all `Everyone can use`
+- admin `Normal players cannot use`
+- player `Administrators can not use, ordinary players can use`
+- console `Only the console can be used`
 
 ### Server Command
 
@@ -46,6 +44,14 @@ permission `all`
 name `/reload`
 
 description `reload the server`
+
+permission `admin`
+
+5. SetAdmin
+
+name `/admin name true/false`
+
+description `add a player as a admin`
 
 permission `admin`
 
