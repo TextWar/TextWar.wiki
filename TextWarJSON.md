@@ -89,6 +89,7 @@ data represents additional json objects, such as map json, etc.
 - Player
 - Map
 - Mob
+- Command
 
 Note：Return here is the content of data after a normal return
 
@@ -135,6 +136,30 @@ Used to update the map information where the player is currently
 ```
 
 ### Mob
+
+### Command
+
+1. Exec Command
+
+```json
+{
+   "type":"command",
+   "player":"$name",
+   "name" : "$command",
+   "args" : ["arg1","arg2"]
+}
+```
+
+2. Do Action
+
+```json
+{
+   "type":"action",
+   "player":"$name",
+   "name" : "$action"
+}
+```
+
 
 ## TextWar Response
 
