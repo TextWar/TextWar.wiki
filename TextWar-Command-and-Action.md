@@ -52,4 +52,4 @@ permission `admin`
 ### Server Action
 1. wsad
 
-description `player moving: /w is up,/s is down,/a is left,/d is right`
+description `player moving: w is up,s is down,a is left,d is right`
