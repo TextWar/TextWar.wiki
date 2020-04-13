@@ -1,4 +1,19 @@
 TextWarJSON is based on the json data standard transmitted by TextWarProtocol. When the client and server interact, we use these json to modify and query player data.
+#### The HeartBeat JSON
+
+The thread that receives the broadcast data will receive the heartbeat packet every second to ensure that the client exists. When the server sends an abnormal heartbeat packet, it will send a CLOSE packet to another Socket responsible for sending the request and close it.
+
+Each time a request is sent, it is necessary to determine whether the return is CLOSE, if it is, then close the socket and exit the server.
+Every time when receiving a broadcast, first determine whether it is a heartbeat packet to shunt it (meaning that this data is used for heartbeat detection or broadcast client)
+
+```json
+{
+    "state" : 101,
+    "message" : "alive?",
+    "data" : {} 
+}
+```
+
 
 #### The Reload JSON
 
