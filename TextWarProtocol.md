@@ -22,7 +22,7 @@ Use a Socket link, work in two threads, one thread is responsible for writing, a
 
 example:
 ```java
-        Socket socket = new Socket();
+Socket socket = new Socket();
         Protocol protocol = new Protocol();
         socket.connect(new InetSocketAddress("127.0.0.1",8765));
         new Thread(()->{
@@ -35,7 +35,7 @@ example:
                             .addJSONCode("password", "12345")
                             .addJSONCode("rad", 5);
                     socket.getOutputStream().write(protocol1.encode());
-                    Thread.sleep(1000);
+                    Thread.sleep(100);
                 } catch (Exception e) {
                     e.printStackTrace();
                 }
@@ -46,10 +46,10 @@ example:
             while(true){
                 try {
                     JSONObject jsonObject = protocol.decode(socket.getInputStream()).getJsonObject();
-                    if((Integer)jsonObject.get("state") == 101){
+                    if((int)jsonObject.get("state") == 101){
                         System.out.println("heartbeat!!");
                     }else{
-                        System.out.println(protocol.decode(socket.getInputStream()).getJsonObject()); 
+                        System.out.println(jsonObject);
                     }
                 }catch (Exception e){
                     e.printStackTrace();
