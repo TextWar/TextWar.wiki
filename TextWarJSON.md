@@ -14,6 +14,7 @@ If you do not enable the split mode, you can use a socket to read and receive, b
 
 ```json
 {
+    "id" : 101,
     "state" : 101,
     "message" : "alive?",
     "data" : {} 
@@ -33,6 +34,7 @@ And the duplicate client will be sent.
 
 ```json
 {
+    "id"   : 100,
     "state" : 100,
     "message" : "close the server",
     "data' : {}
