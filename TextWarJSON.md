@@ -99,6 +99,7 @@ data represents additional json objects, such as map json, etc.
 
 ```json
 {
+    "id"  : id
     "state" : code,
     "message" : "xxx",
     "data" : {json}
@@ -126,7 +127,7 @@ Note：Return here is the content of data after a normal return
     "rad"    : 5 //Player-centered field of vision after the delegate returns to the map
 }
 ``` 
-return: the map json
+return: the map json id = 2
 
 2. Player Login
 
@@ -139,7 +140,7 @@ return: the map json
     "rad"    : 5
 }
 ```
-return: the map json
+return: the map json id = 2
 
 ### Map
 
@@ -155,6 +156,7 @@ Used to update the map information where the player is currently
       "rad"    : 5
 }
 ```
+return: the map json id = 1
 
 ### Mob
 
@@ -171,6 +173,7 @@ Used to update the map information where the player is currently
 }
 ```
 
+return the command message id = 3
 2. Do Action
 
 ```json
@@ -180,13 +183,14 @@ Used to update the map information where the player is currently
    "name" : "$action"
 }
 ```
-
+return the command message id = 3
 
 ## TextWar Response
 
 1. send message to a player
 ```json
 {
+   "id"  : 4,
    "state" : 200,
    "message" : "id: #{qq} send a message",
    "data":{
@@ -199,6 +203,7 @@ Used to update the map information where the player is currently
 2. player chats
 ```json
 {
+   "id"    : 5,
    "state" : 200,
    "message" : "id: #{qq} send a message",
    "data":{
@@ -211,6 +216,7 @@ Used to update the map information where the player is currently
 3. server broadcast
 ```json
 {
+   "id"    : 6,
    "state" : 200,
    "message" : "broadcast",
    "data":{
