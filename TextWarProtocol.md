@@ -12,7 +12,10 @@ Data-Length: xxx\r\n\r\n
 ```
 The client needs to verify that the timestamp in the packet is bigger than the timestamp of the previous packet, and the Data-Length matches the length of the data json (after base64 encoding).
 
-The TextWar has two modes: `splitting mode` or `common mode`
+The TextWar Protocol has two working modes: `splitting mode` or `common mode`
+
+The splittingMode of `server.cfg` determines which working mode the server uses
+
 If you are in common mode:
 
 Use a Socket link, work in two threads, one thread is responsible for writing, and one thread is responsible for reading, and then flow information to the required place according to message and state
