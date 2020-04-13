@@ -18,7 +18,7 @@ TextWar protocol sending and receiving methods
 3. The second connected Socket is only responsible for receiving the information broadcast by the server.
 4. The second connected socket is responsible for receiving ALIVE packets (state is 101) to determine whether the client is connected to the server. After receiving the CLOSE packet, the first connected socket will also receive a CLOSE packet and two After this all must be disconnected.
 
-code:
+example:
 
 ```java
 Socket socket1 = new Socket();
