@@ -19,6 +19,8 @@ EventManager is used to indicate a method that will be called by the event, whic
 - PlayerEvent
    - PlayerJoinEvent
    - PlayerExitEvent
+   - PlayerActionEvent
+     - PlayerMoveEvent
 - MapEvent
    - MapLoadEvent
 - ProtocolEvent
