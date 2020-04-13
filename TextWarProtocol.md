@@ -46,7 +46,7 @@ example:
             while(true){
                 try {
                     JSONObject jsonObject = protocol.decode(socket.getInputStream()).getJsonObject();
-                    if((Integer)jsonObject.get("state") == 1){
+                    if((Integer)jsonObject.get("state") == 101){
                         System.out.println("heartbeat!!");
                     }else{
                         System.out.println(protocol.decode(socket.getInputStream()).getJsonObject()); 
