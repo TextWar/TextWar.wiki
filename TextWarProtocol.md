@@ -38,7 +38,7 @@ Socket socket1 = new Socket();
                             .addJSONCode("rad", 5);
                     socket1.getOutputStream().write(protocol1.encode());
                     TextWarProtocol response = protocol.decode(socket1.getInputStream());
-                    if (response.getJsonObject().get("state") != null && (int) response.getJsonObject().get("state") == Handler.CLOSE) {
+                    if ((int) response.getJsonObject().get("state") == Handler.CLOSE) {
                         System.out.println("disconnect");
                         break;
                     } else {
