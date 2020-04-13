@@ -35,9 +35,11 @@ The communication part and protocol part of this code do not provide encryption 
 #### Project Structure
 
 - [PHPTextWarClient](https://github.com/TextWar/TextWar-PHP-Client)
+- [PythonClient](https://github.com/TextWar/TextWar-Client)
 - [PythonPlugin](https://github.com/TextWar/TextWar-PythonPlugin)
 - [PythonTextWarMapEditor](https://github.com/TextWar/Textwar-MapEditor)
 - [PythonTextWarMapGenerator](https://github.com/TextWar/textwar-py)
+- [TextWarKit](https://github.com/TextWar/TextWar-Kit)
 - [TextWarPom](https://github.com/TextWar/TextWar/tree/master/textwar_pom)
 - [TextWarCore](https://github.com/TextWar/TextWar/tree/master/textwar)
 - [TextWarClientConnector](https://github.com/TextWar/TextWar/tree/master/textwar_client_connector)
