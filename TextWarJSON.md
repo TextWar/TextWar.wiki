@@ -74,7 +74,7 @@ For example, `0` is `aa` in the case, and `1` is `bb`.
 }
 ```
 
-If the map is intercepted by the server, it will also carry a `playerX` and `playerY`
+If the map is intercepted by the server, it will also carry `leftX`,`leftY`,`rightX`,`rightY`,`playerX` and `playerY`
 #### The Send JSON
 
 `SendJSON` is mainly a request sent by the client to the server, and the server will find the corresponding parsing handler according to the type
