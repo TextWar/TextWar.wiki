@@ -2,7 +2,7 @@
 
 #### Project Tests
 
-- [Tests](tests)
+- [Tests](https://github.com/TextWar/tests)
 
 #### Project Dependency
 
