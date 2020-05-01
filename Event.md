@@ -21,11 +21,18 @@ EventManager is used to indicate a method that will be called by the event, whic
    - PlayerExitEvent
    - PlayerActionEvent
      - PlayerMoveEvent
+   - MessageEvent
+     - PlayerChatEvent
+     - BroadcastEvent
+     - PlayerMessageEvent
 - MapEvent
    - MapLoadEvent
 - ProtocolEvent
    - PacketReceiveEvent
    - PacketSendEvent
-- Command
+- CommandEvent
    - CommandExecuteEvent
    - FoundCommandEvent
+- ServerCloseEvent
+- ServerReloadEvent
+
