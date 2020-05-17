@@ -105,7 +105,8 @@ data represents additional json objects, such as map json, etc.
     "id"  : id
     "state" : code,
     "message" : "xxx",
-    "data" : {json}
+    "data" : {json},
+    "action" : the action of the request
 }
 ```
 
