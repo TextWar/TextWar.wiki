@@ -158,7 +158,7 @@ upload
 }
 ```
 
-reponse: {} id = 4 
+reponse: {} id = 5
 
 get
 ```json
@@ -169,7 +169,7 @@ get
 }
 ```
 
-reponse: {"image":base64} id = 4
+reponse: {"image":base64} id = 5
 
 ### Map
 
