@@ -145,6 +145,31 @@ return: the map json id = 2
 ```
 return: the map json id = 2
 
+3. Player Image 
+
+upload
+```json
+{
+    "type" : "image",
+    "action" : "upload",
+    "image" : base64,
+    "id" : player_id
+}
+```
+
+reponse: {} id = 4 
+
+get
+```json
+{
+ "type" : "image",
+ "action" : "get",
+ "id" : player_id
+}
+```
+
+reponse: {"image":base64} id = 4
+
 ### Map
 
 1. Map Update
