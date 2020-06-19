@@ -165,7 +165,7 @@ get
 {
  "type" : "image",
  "action" : "get",
- "id" : player_id
+ "player_id" : player_id
 }
 ```
 
